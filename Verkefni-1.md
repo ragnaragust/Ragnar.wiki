@@ -2,4 +2,3 @@
 
 ---
 
-[tskoli](https://tskoli.is/)
